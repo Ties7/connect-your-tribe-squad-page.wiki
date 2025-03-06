@@ -35,3 +35,7 @@ Ik heb met mijn groepje geschetst hoe onze gezamenlijke squadpage eruit komt te 
 26/2
 We hebben met ons groepje met elkaar besproken waar we zijn en wat er nog gebeurd moet worden. We kwamen erachter dat we nog wel echt wat moeten doen. Ik ben verder aan de slag gegaan met de chatfunctie werkend krijgen en stylen.
 issue ervan: https://github.com/kimnikitaschijf/connect-your-tribe-team-squad-page/issues/6
+
+28/2
+Vandaag heb ik veel getekend :)
+We hebben met ons groepje een metafoor tekening gemaakt over hoe wij vonden dat onze samenwerking ging. Ook heb ik in portflow gereflecteerd op samenwerken, Probleemoplossend vermogen en Lerend vermogen. Ik ben daar nog niet helemaal klaar mee dus daar ga ik in het weekend mee verder. Ook hadden we op het einde een kleine presentatie over wat wij hadden gemaakt wat best leuk was. Ik heb vandaag geleerd hoe je in woorden moet brengen wat belangrijk is voor een goede samenwerking.
