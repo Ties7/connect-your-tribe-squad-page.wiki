@@ -5,6 +5,8 @@ Laat iedereen zien die in hun bio Frontend hebben. https://fdnd.directus.app/ite
 Zoeken naar specefiek woord. https://fdnd.directus.app/items/person/?search=frisbee
 
 # learning log sprint 7
+
+### Week 1
 3/2
 Ik heb vandaag voor het eerst met json en node gewerkt, ik heb oefeningetjes gemaakt met het maken van urls om verschillende data op te halen uit de json. Ik vind het nog best wel lastig en snap er eigenlijk nog niet heel veel van.
 ontwerp: https://github.com/Ties7/connect-your-tribe-profile-card/issues/1
@@ -19,3 +21,12 @@ datum/tijd: https://github.com/Ties7/connect-your-tribe-profile-card/blob/main/v
 7/2
 Vandaag hadden we een code en design review wat heel leerzaam was om andermans werk te zien.
 schetsen + reviews: https://github.com/Ties7/connect-your-tribe-profile-card/issues/1
+
+### Week 2
+(de 2de week was ik op vakantie dus ik heb in de vakantie deze week ingehaald)
+Mijn 6 designs: https://github.com/Ties7/connect-your-tribe-squad-page/issues/2
+Mijn gekozen idee is om een website te maken met flipcards. Op elke flipcard staat op de voorkant de avatar + naam van de persoon. Als je het kaartje hoverd dan flipt die en wordt de achtergrond van het kaartje de lievelingskleur van die persoon en in het midden komt de favorieten emoji van die persoon te staan.
+Live website: https://connect-your-tribe-squad-page-v8wp.onrender.com/
+
+### Week 3
+24/2
