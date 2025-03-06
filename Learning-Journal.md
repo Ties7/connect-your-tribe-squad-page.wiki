@@ -30,3 +30,8 @@ Live website: https://connect-your-tribe-squad-page-v8wp.onrender.com/
 
 ### Week 3
 24/2
+Ik heb met mijn groepje geschetst hoe onze gezamenlijke squadpage eruit komt te zien. Ik heb vandaag geleerd over het posten en bewaren van data. Ik ben hier meteen zelf mee aan de slag gegaan, aangezien ik voor de squadpage de chat functie moet maken. Ook heb veel uitleg gekregen over hoe posten werkt van Kim en Viresh :)
+
+26/2
+We hebben met ons groepje met elkaar besproken waar we zijn en wat er nog gebeurd moet worden. We kwamen erachter dat we nog wel echt wat moeten doen. Ik ben verder aan de slag gegaan met de chatfunctie werkend krijgen en stylen.
+issue ervan: https://github.com/kimnikitaschijf/connect-your-tribe-team-squad-page/issues/6
